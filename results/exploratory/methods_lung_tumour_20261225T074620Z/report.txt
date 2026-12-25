@@ -1,0 +1,20 @@
+LUNG_TUMOUR - all methods (68 queries, 13 volumes; mean of per-volume means ± std over volumes)
+====================================================================================================
+Method                          Dice     IoU    Prec     Rec    BIoU   Time ms  Δ Dice vs Base   Holm p
+Baseline                0.011±0.029   0.006   0.015   0.010   0.006       459               —         
+Enhanced v2 (FoB)       0.042±0.042   0.023   0.026   0.256   0.022       913          +0.031   0.0315
+A5 (adaptive)           0.013±0.032   0.007   0.016   0.043   0.008       526          +0.002    0.125
+Single-mask             0.070±0.067   0.040   0.049   0.213   0.039       921          +0.060   0.0315
+
+A5 kept the Baseline box on 88% of queries.
+Mean Dice after 0..5 simulated clicks: Baseline 0.023 → 0.274 → 0.421 → 0.528 → 0.573 → 0.595 | A5 0.026 → 0.234 → 0.435 → 0.520 → 0.579 → 0.596
+Uncertainty vs Dice (Spearman rho, slice level / unit level):
+  baseline_entropy_score         +0.081 (p=0.51, n=68) / +0.079 (p=0.8, n=13)
+  baseline_disagreement_score    +0.093 (p=0.45, n=68) / -0.026 (p=0.93, n=13)
+  baseline_variance_score        +0.129 (p=0.29, n=68) / +0.035 (p=0.91, n=13)
+  a5_entropy_score               +0.165 (p=0.18, n=68) / +0.357 (p=0.23, n=13)
+  a5_disagreement_score          +0.088 (p=0.48, n=68) / +0.210 (p=0.49, n=13)
+  a5_variance_score              +0.290 (p=0.017, n=68) / +0.379 (p=0.2, n=13)
+
+Reproduction check: Baseline Dice 0.0108 vs earlier run 0.011 -> MATCH
+Frozen-Baseline mask mismatches: 0 | failed queries: 0 | runtime 76.0 s

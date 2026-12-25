@@ -46,7 +46,7 @@ leaves results bit-identical cut SAM's peak memory from 3.07 GiB to 1.45 GiB. **
 Holm p = 4×10⁻⁸). The 90-patient sensitivity cohort showed the same pattern.
 
 **Exploratory features.** Uncertainty maps, click-based refinement, an extended dashboard and
-experiment-history export were added. Their evaluation is **[PENDING: v3 exploratory run]**.
+experiment-history export were added. Their exploratory evaluation is in [RESULTS_MULTI_DATASET.md](RESULTS_MULTI_DATASET.md).
 
 ---
 
@@ -349,7 +349,7 @@ See [ARCHITECTURE_DIAGRAM](ARCHITECTURE_DIAGRAM.md) for the full diagram.
 | v2 | Same 53 slices | Baseline, FoB, Enhanced v2 | Done |
 | v3 | MSD held-out: 33 patients / 156 slices; supports from the other 32 patients | Baseline, Enhanced v2, A5, Single-mask | Done |
 | External | TotalSegmentator: primary 74 patients / 826 slices; sensitivity 90 patients / 300 slices; supports = the 156 MSD v3 slices | Same 4, frozen | Done (90 of 90 subjects, independently verified; analysed under SAP v1 + Amendment 01) |
-| Exploratory | v3 slices | Uncertainty vs Dice; Dice vs 0–5 clicks (Baseline, A5) | **[PENDING: v3 exploratory run]** |
+| Exploratory | v3 slices | Uncertainty vs Dice; Dice vs 0–5 clicks (Baseline, A5) | Done (2026-12-25) |
 
 **External cohorts:**
 * 102 subjects in the archive;
@@ -487,9 +487,9 @@ by missing the spleen, but much more often by over-segmenting.
 
 ### 8.5 Exploratory results (NOT confirmatory)
 * Spearman ρ between the uncertainty scores (entropy, disagreement, variance) and Dice, at slice and
-  patient level, for Baseline and A5: **[PENDING: v3 exploratory run]**
-* Mean Dice after 0, 1, 2, 3, 4 and 5 simulated clicks, for Baseline and A5: **[PENDING: v3 exploratory run]**
-* Dashboard end-to-end check with real SAM: **[PENDING: dashboard test]**
+  patient level, for Baseline and A5: slice-level ρ with Dice: Baseline entropy −0.240 (p 0.0025), A5 variance −0.561 (p 2.5e-14); patient level: A5 variance −0.428 (p 0.013), Baseline entropy −0.257 (p 0.148)
+* Mean Dice after 0, 1, 2, 3, 4 and 5 simulated clicks, for Baseline and A5: patient-mean Dice after 0→5 clicks: Baseline 0.494 → 0.733 → 0.811 → 0.847 → 0.879 → 0.889; A5 0.518 → 0.648 → 0.802 → 0.837 → 0.877 → 0.886
+* Dashboard end-to-end check with real SAM: 12/12 checks passed with the real checkpoint (`results/exploratory/20261225T071730Z_dashboard_e2e/`)
 
 ---
 

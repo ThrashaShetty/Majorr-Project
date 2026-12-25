@@ -27,7 +27,7 @@
 | v3 (33 patients) | Mean of per-patient Dice: Baseline 0.494 · Enhanced v2 0.329 · A5 0.518 · Single-mask 0.307. A5 vs Baseline Holm p = 0.29 |
 | External, primary (74 patients) | Mean of per-patient Dice: Baseline 0.452 · Enhanced v2 0.289 · A5 0.450 · Single-mask 0.288. A5 vs Baseline −0.002 [−0.021, +0.016], Holm p = 1.0; Enhanced v2 vs Baseline −0.163, Holm p = 4e-8 (worse) |
 | External, sensitivity (90 patients) | Baseline 0.478 · Enhanced v2 0.295 · A5 0.488 · Single-mask 0.294. A5 vs Baseline +0.010, Holm p = 0.45; Enhanced v2 vs Baseline −0.183, Holm p = 1e-8 (worse) |
-| Exploratory (not confirmatory) | Uncertainty vs Dice (Spearman), and Dice vs 0–5 simulated clicks, for Baseline and A5 on the 156 v3 slices: **[PENDING: v3 exploratory run]** (`experiments/exploratory/v3_uncertainty_and_clicks.py`) |
+| Exploratory (not confirmatory) | Uncertainty vs Dice (Spearman), and Dice vs 0–5 simulated clicks, for Baseline and A5 on the 156 v3 slices: slice-level ρ with Dice: Baseline entropy −0.240 (p 0.0025), A5 variance −0.561 (p 2.5e-14); patient level: A5 variance −0.428 (p 0.013), Baseline entropy −0.257 (p 0.148); patient-mean Dice after 0→5 clicks: Baseline 0.494 → 0.733 → 0.811 → 0.847 → 0.879 → 0.889; A5 0.518 → 0.648 → 0.802 → 0.837 → 0.877 → 0.886 (`experiments/exploratory/v3_uncertainty_and_clicks.py`) |
 
 ## Measured performance (external pilot, s0965)
 

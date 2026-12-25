@@ -1,8 +1,9 @@
 # Documentation index
 
 These documents were drafted on 2026-11-23 from verified project information. External-evaluation results
-were added on 2026-11-24 from the verified Phase B analysis. Items still marked **[PENDING: …]** are other
-work (exploratory runs, dashboard test, figures, citations). The project's main `README.md` is unchanged.
+were added on 2026-11-24 from the verified Phase B analysis. Exploratory real-SAM results (v3 uncertainty and clicks, dashboard check, 5-dataset method comparison) were
+added on 2026-12-25 in `RESULTS_MULTI_DATASET.md`. Items still marked **[PENDING: …]** are other
+work (figures, citations). The project's main `README.md` is unchanged.
 
 | Document | Content |
 |---|---|
@@ -22,6 +23,7 @@ work (exploratory runs, dashboard test, figures, citations). The project's main 
 | [REFERENCES](REFERENCES.md) | Real references, each with its verification status |
 | [SAP_AMENDMENT_01_2026-11-23](SAP_AMENDMENT_01_2026-11-23.md) | Clarification of the plan's §7 bootstrap streams |
 | [EXPLORATORY_FEATURES](EXPLORATORY_FEATURES.md) | Phase C: uncertainty, click refinement, extended dashboard, history and export (exploratory) |
+| [RESULTS_MULTI_DATASET](RESULTS_MULTI_DATASET.md) | Real-SAM exploratory results: 5-dataset method comparison, uncertainty, clicks, dashboard check, final conclusion |
 | [ARCHITECTURE_DIAGRAM](ARCHITECTURE_DIAGRAM.md) | Full-pipeline Mermaid diagram |
 | [CONSENT_FORM_SUMMARY](CONSENT_FORM_SUMMARY.md) | Consent-form title, team, abstract, objectives, scope and expected outcomes |
 | [OBJECTIVES_STATUS](OBJECTIVES_STATUS.md) | The 10 consent-form objectives mapped to files, evidence and status |

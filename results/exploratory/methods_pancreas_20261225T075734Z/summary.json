@@ -1,0 +1,269 @@
+{
+ "label": "EXPLORATORY - multi-organ extension of the frozen spleen protocol",
+ "organ": "pancreas",
+ "data_dir": "/content/Majorr-Project/data/Task07_Pancreas",
+ "label_idx": [
+  1,
+  2
+ ],
+ "device": "cuda:0",
+ "seed": 42,
+ "k_perturbations": 8,
+ "n_clicks": 5,
+ "unit": "volume",
+ "volumes_total": 281,
+ "support_volumes": 225,
+ "query_volumes": 56,
+ "excluded_slices": {
+  "no_foreground": 3716
+ },
+ "n_queries": 367,
+ "n_success": 367,
+ "failed": [],
+ "baseline_mask_mismatches_vs_frozen": 0,
+ "reproduces_earlier_baseline": {
+  "expected_baseline_dice": 0.2981,
+  "this_run_baseline_dice": 0.29810086214269305,
+  "matches": true
+ },
+ "a5_used_box_fraction": 0.7901907356948229,
+ "summary": {
+  "baseline": {
+   "n_rows": 367,
+   "n_success": 367,
+   "n_failed": 0,
+   "n_units": 56,
+   "unit": "volume",
+   "dice_mean": 0.29810086214269305,
+   "dice_std": 0.19201090558299533,
+   "slice_dice_mean": 0.2851187076841414,
+   "slice_dice_std": 0.2999116222690307,
+   "iou_mean": 0.21818969833806165,
+   "iou_std": 0.15491726915932258,
+   "slice_iou_mean": 0.207942137397707,
+   "slice_iou_std": 0.2408956752309097,
+   "precision_mean": 0.30609616513753235,
+   "precision_std": 0.20062419243770907,
+   "slice_precision_mean": 0.2925741234971922,
+   "slice_precision_std": 0.32121267705721324,
+   "recall_mean": 0.40433605317168314,
+   "recall_std": 0.2553016110697591,
+   "slice_recall_mean": 0.39011416283612094,
+   "slice_recall_std": 0.4061239035311608,
+   "boundary_iou_mean": 0.2094011443391331,
+   "boundary_iou_std": 0.149580735873034,
+   "slice_boundary_iou_mean": 0.1999568788042508,
+   "slice_boundary_iou_std": 0.23461890275936703,
+   "inference_ms_mean": 501.023880029461,
+   "inference_ms_std": 35.34676933658118,
+   "slice_inference_ms_mean": 502.8896639508719,
+   "slice_inference_ms_std": 47.73072918752906
+  },
+  "enhanced": {
+   "n_rows": 367,
+   "n_success": 367,
+   "n_failed": 0,
+   "n_units": 56,
+   "unit": "volume",
+   "dice_mean": 0.18843737350443343,
+   "dice_std": 0.11476272570531347,
+   "slice_dice_mean": 0.18202577464895017,
+   "slice_dice_std": 0.201539144209206,
+   "iou_mean": 0.12022331397899584,
+   "iou_std": 0.08253850600108181,
+   "slice_iou_mean": 0.11639421754585896,
+   "slice_iou_std": 0.1483458419338707,
+   "precision_mean": 0.14570476772952334,
+   "precision_std": 0.10369874089406582,
+   "slice_precision_mean": 0.14315129192517384,
+   "slice_precision_std": 0.1894905951751156,
+   "recall_mean": 0.4895778712452991,
+   "recall_std": 0.2669877898046973,
+   "slice_recall_mean": 0.4759476796616972,
+   "slice_recall_std": 0.40186070160352505,
+   "boundary_iou_mean": 0.11427302343151848,
+   "boundary_iou_std": 0.07891675993004071,
+   "slice_boundary_iou_mean": 0.11087920095457736,
+   "slice_boundary_iou_std": 0.1425959013790996,
+   "inference_ms_mean": 1004.7928002243783,
+   "inference_ms_std": 70.36394514831872,
+   "slice_inference_ms_mean": 1008.5005737736802,
+   "slice_inference_ms_std": 75.62737493096897
+  },
+  "a5": {
+   "n_rows": 367,
+   "n_success": 367,
+   "n_failed": 0,
+   "n_units": 56,
+   "unit": "volume",
+   "dice_mean": 0.29175785522058534,
+   "dice_std": 0.18897956147497397,
+   "slice_dice_mean": 0.2809079143293345,
+   "slice_dice_std": 0.29380633306229165,
+   "iou_mean": 0.21264099324537122,
+   "iou_std": 0.15353287530792575,
+   "slice_iou_mean": 0.2033566642324694,
+   "slice_iou_std": 0.23626367891478647,
+   "precision_mean": 0.2948664433219324,
+   "precision_std": 0.19840461095454306,
+   "slice_precision_mean": 0.28452051921190313,
+   "slice_precision_std": 0.31813107375470967,
+   "recall_mean": 0.42503474825268334,
+   "recall_std": 0.252617385339859,
+   "slice_recall_mean": 0.4184864072995699,
+   "slice_recall_std": 0.4031104167562289,
+   "boundary_iou_mean": 0.20487571617073422,
+   "boundary_iou_std": 0.14870318725675366,
+   "slice_boundary_iou_mean": 0.19628481769105638,
+   "slice_boundary_iou_std": 0.2300076978493846,
+   "inference_ms_mean": 701.971976320292,
+   "inference_ms_std": 211.37444061767442,
+   "slice_inference_ms_mean": 714.261201149758,
+   "slice_inference_ms_std": 414.82794738901345
+  },
+  "single": {
+   "n_rows": 367,
+   "n_success": 367,
+   "n_failed": 0,
+   "n_units": 56,
+   "unit": "volume",
+   "dice_mean": 0.16952697082203658,
+   "dice_std": 0.12015096761841818,
+   "slice_dice_mean": 0.16383462879136132,
+   "slice_dice_std": 0.2026116276723361,
+   "iou_mean": 0.1090391423324544,
+   "iou_std": 0.08748390172965412,
+   "slice_iou_mean": 0.10572112902797583,
+   "slice_iou_std": 0.1513712428222509,
+   "precision_mean": 0.14023295356314605,
+   "precision_std": 0.1108946617296852,
+   "slice_precision_mean": 0.13832674585343563,
+   "slice_precision_std": 0.19636935615956214,
+   "recall_mean": 0.3674416519447163,
+   "recall_std": 0.24001432105635914,
+   "slice_recall_mean": 0.35213954005300585,
+   "slice_recall_std": 0.37543499122662205,
+   "boundary_iou_mean": 0.1070619646893274,
+   "boundary_iou_std": 0.0860158145299746,
+   "slice_boundary_iou_mean": 0.10385995556175388,
+   "slice_boundary_iou_std": 0.1482916510629487,
+   "inference_ms_mean": 1014.4284698107866,
+   "inference_ms_std": 70.43419026765146,
+   "slice_inference_ms_mean": 1018.0625821360418,
+   "slice_inference_ms_std": 75.8610030071788
+  }
+ },
+ "paired_vs_baseline": {
+  "enhanced": {
+   "mean_diff_vs_baseline": -0.1096634886382596,
+   "n_units": 56,
+   "wilcoxon_p": 5.487017012586496e-07,
+   "holm_p": 1.0974034025172992e-06
+  },
+  "a5": {
+   "mean_diff_vs_baseline": -0.006343006922107766,
+   "n_units": 56,
+   "wilcoxon_p": 0.6241950204767168,
+   "holm_p": 0.6241950204767168
+  },
+  "single": {
+   "mean_diff_vs_baseline": -0.12857389132065647,
+   "n_units": 56,
+   "wilcoxon_p": 4.414729440186924e-08,
+   "holm_p": 1.3244188320560773e-07
+  }
+ },
+ "uncertainty_vs_dice": {
+  "baseline_entropy_score": {
+   "slice_level": {
+    "rho": -0.01691642743718439,
+    "p": 0.7467030264951872,
+    "n": 367
+   },
+   "unit_level": {
+    "rho": 0.10922948103920578,
+    "p": 0.4229205972933765,
+    "n": 56
+   }
+  },
+  "baseline_disagreement_score": {
+   "slice_level": {
+    "rho": -0.013229690802489428,
+    "p": 0.8005843747949752,
+    "n": 367
+   },
+   "unit_level": {
+    "rho": 0.16760368429795527,
+    "p": 0.21694264615423828,
+    "n": 56
+   }
+  },
+  "baseline_variance_score": {
+   "slice_level": {
+    "rho": -0.1262527904639948,
+    "p": 0.015516408988224432,
+    "n": 367
+   },
+   "unit_level": {
+    "rho": -0.1484646012622997,
+    "p": 0.2748266426307374,
+    "n": 56
+   }
+  },
+  "a5_entropy_score": {
+   "slice_level": {
+    "rho": -0.1116141262358539,
+    "p": 0.032548559024127184,
+    "n": 367
+   },
+   "unit_level": {
+    "rho": 0.008886002837982947,
+    "p": 0.9481754242838953,
+    "n": 56
+   }
+  },
+  "a5_disagreement_score": {
+   "slice_level": {
+    "rho": -0.05981298462670929,
+    "p": 0.2530524516055968,
+    "n": 367
+   },
+   "unit_level": {
+    "rho": 0.19019463766682732,
+    "p": 0.16030747059116698,
+    "n": 56
+   }
+  },
+  "a5_variance_score": {
+   "slice_level": {
+    "rho": -0.21081193292146577,
+    "p": 4.688491825236922e-05,
+    "n": 367
+   },
+   "unit_level": {
+    "rho": -0.28551410657119053,
+    "p": 0.0329229460550138,
+    "n": 56
+   }
+  }
+ },
+ "mean_dice_by_clicks": {
+  "baseline": [
+   0.2851187076841414,
+   0.41477695060622216,
+   0.5259138945980725,
+   0.619461870076169,
+   0.6969115640899373,
+   0.7544472882388119
+  ],
+  "a5": [
+   0.2809079143293345,
+   0.3961118576299792,
+   0.5198183675859737,
+   0.6174285069778557,
+   0.6879354634463115,
+   0.7478779195582285
+  ]
+ },
+ "runtime_s": 432.2
+}

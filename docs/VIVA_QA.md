@@ -149,8 +149,9 @@ There are two signals; neither needs dropout, which SAM ViT-B doesn't have:
 The per-slice score is the mean over a region around the predicted mask.
 
 **23. Does uncertainty predict errors?**
-**[PENDING: v3 exploratory run.]** We will report the Spearman correlation with Dice, at slice and
-patient level, whatever the sign. The scores measure sensitivity, not calibrated error probability.
+Partly. On spleen v3 the A5 perturbation variance has Spearman ρ −0.561 with Dice at slice level and −0.428 at
+patient level (p 0.013); Baseline entropy is weaker (−0.240). It is strongest on liver (patient ρ −0.830) and
+skin (−0.608), and absent on lung tumour, where nearly every prediction misses. The scores measure sensitivity, not calibrated error probability.
 
 **24. How does interactive refinement work?**
 * The user clicks to add (positive) or remove (negative).

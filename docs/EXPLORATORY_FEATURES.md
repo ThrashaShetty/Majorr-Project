@@ -7,9 +7,9 @@
 
 | Feature | Files | Tests (synthetic or fake SAM) | Real-SAM status |
 |---|---|---|---|
-| Uncertainty maps (C.1) | `src/extensions/uncertainty.py` | `tests/test_ext_uncertainty.py` (8) | v3 correlation study **[PENDING: v3 exploratory run]** |
-| Click refinement (C.2) | `src/extensions/refinement.py` | `tests/test_ext_refinement.py` (8) | v3 simulated-click study **[PENDING: v3 exploratory run]** |
-| Extended API and dashboard (C.3) | `backend/extensions/{service,app,serve}.py`, `frontend/dashboard.html` | `tests/test_ext_api.py` (13) | Real-SAM end-to-end check **[PENDING: dashboard test]** |
+| Uncertainty maps (C.1) | `src/extensions/uncertainty.py` | `tests/test_ext_uncertainty.py` (8) | v3 correlation study: done ([RESULTS_MULTI_DATASET.md](RESULTS_MULTI_DATASET.md) §3) |
+| Click refinement (C.2) | `src/extensions/refinement.py` | `tests/test_ext_refinement.py` (8) | v3 simulated-click study: done (§4) |
+| Extended API and dashboard (C.3) | `backend/extensions/{service,app,serve}.py`, `frontend/dashboard.html` | `tests/test_ext_api.py` (13) | Real-SAM end-to-end check 12/12 checks passed (2026-12-25) |
 | History and report export (C.4) | `backend/extensions/{history,report}.py` | `tests/test_ext_history.py` (8) | Works without SAM. Not yet exercised on real runs |
 | Held v3 study script | `experiments/exploratory/v3_uncertainty_and_clicks.py` | `--check` passes (156 slices, 33 patients) | **Not run** (needs RAM) |
 | MRI cross-modality check (C.5, optional) | — | — | **Not done** (no MRI dataset downloaded) |
@@ -54,8 +54,8 @@ pixel. The **variance map** is 4p(1 − p), scaled to [0, 1].
 * These scores measure SAM's **sensitivity** to its own outputs and to small prompt changes. They are
   not calibrated probabilities of error.
 * Whether they predict Dice is the question of the v3 study: Spearman ρ, at slice level (n = 156) and
-  patient level (n = 33). Results: **[PENDING: v3 exploratory run]**. They will be reported whatever
-  their sign or p-value.
+  patient level (n = 33). Results (2026-12-25): slice-level ρ with Dice: Baseline entropy −0.240 (p 0.0025), A5 variance −0.561 (p 2.5e-14); patient level: A5 variance −0.428 (p 0.013), Baseline entropy −0.257 (p 0.148). Reported as found; see
+  [RESULTS_MULTI_DATASET.md](RESULTS_MULTI_DATASET.md) §3.
 
 ---
 
@@ -90,7 +90,7 @@ This converts a binary mask into SAM's mask-input frame, so a refinement can sta
 
 ### Evaluation
 Mean Dice vs number of clicks (0–5), for Baseline and A5, on the 156 v3 slices.
-**[PENDING: v3 exploratory run]**
+Result (2026-12-25): patient-mean Dice after 0→5 clicks: Baseline 0.494 → 0.733 → 0.811 → 0.847 → 0.879 → 0.889; A5 0.518 → 0.648 → 0.802 → 0.837 → 0.877 → 0.886.
 
 ---
 
@@ -169,10 +169,11 @@ The full endpoint reference is in [API_DOCUMENTATION](API_DOCUMENTATION.md#exten
 
 ## 5. Limitations of the exploratory features
 
-* **Not validated on real SAM yet.**
-  * Every test uses synthetic or fake models.
-  * The v3 correlation and click studies, and an end-to-end dashboard run with the real checkpoint, are
-    **pending**: [PENDING: v3 exploratory run], [PENDING: dashboard test].
+* **Validated on real SAM only in exploratory runs.**
+  * Unit tests use synthetic or fake models.
+  * The v3 correlation and click studies and the real-checkpoint dashboard check were run on 2026-12-25
+    (12/12 checks); they are exploratory, not part of the frozen confirmatory analysis.
+  * The click study uses a deterministic simulated user, not real annotators.
 * **The Enhanced v2 mask in the dashboard is decoded again from the frozen pipeline's prompt.** In the
   research scripts the frozen pipeline returns the mask directly. The two should be identical, but this
   has **not yet been checked on real SAM**. For Baseline, the v3 study script counts and reports any

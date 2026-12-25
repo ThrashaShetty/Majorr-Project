@@ -115,8 +115,8 @@
 * Uncertainty maps: multimask entropy and disagreement, plus K-perturbation variance.
 * Click refinement: SAM with `mask_input` plus clicks; a simulated user for evaluation.
 * Dashboard: all 4 methods, prompts drawn, uncertainty, click-to-refine, history, CSV/HTML/PDF export.
-* Uncertainty vs Dice: **[PENDING: v3 exploratory run]**. Dice vs clicks: **[PENDING: v3 exploratory run]**.
-* **Figure:** a dashboard screenshot **[PENDING: dashboard test]**.
+* Uncertainty vs Dice: A5 variance ρ −0.561 (slice), −0.428 (patient). Dice vs clicks: Baseline 0.494 → 0.889 after 5 clicks.
+* **Figure:** a dashboard screenshot from `results/exploratory/20261225T071730Z_dashboard_e2e/` or `frontend/results.html`.
 
 ### 15. Limitations, conclusion and future work
 * **Limitations:**

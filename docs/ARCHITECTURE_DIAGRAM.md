@@ -72,7 +72,7 @@ flowchart TD
     subgraph XT["Exploratory extensions (Phase C, new files only)"]
         UNC["Uncertainty · src/extensions/uncertainty.py<br/>multimask entropy / disagreement<br/>K-perturbation variance → heatmap + score"]
         REF["Refinement · src/extensions/refinement.py<br/>mask_input + clicks<br/>simulated user (largest error region)"]
-        V3X["v3 exploratory study<br/>experiments/exploratory/v3_uncertainty_and_clicks.py<br/>[PENDING: run]"]
+        V3X["v3 exploratory study<br/>experiments/exploratory/v3_uncertainty_and_clicks.py<br/>run 2026-12-25"]
     end
     DEC -. "same predictor" .-> UNC
     DEC -. "same predictor" .-> REF

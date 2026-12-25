@@ -48,9 +48,10 @@
 * **No authentication.** The API is for local use only.
 
 ## Exploratory features (Phase C)
-* **Not validated with real SAM yet.**
-  * Uncertainty, click refinement and the extended dashboard are tested only with synthetic or fake models.
-  * The v3 studies (uncertainty vs Dice; Dice vs clicks) are **[PENDING: v3 exploratory run]**.
+* **Validated with real SAM only in exploratory runs.**
+  * Unit tests use synthetic or fake models; the real-model v3 studies and dashboard check (2026-12-25) are exploratory.
+  * Refinement is measured with a simulated user, not real annotators.
+  * The multi-dataset runs use one fixed protocol and no tuning per dataset; the spleen run there is the 8-patient exploratory split.
 * **Uncertainty is heuristic.** It measures sensitivity to SAM's outputs and to small prompt
   perturbations; it is not calibrated, and MC Dropout is impossible because SAM ViT-B has no dropout.
 * **The simulated clicks use the ground truth,** so they give an upper bound, not real user effort.

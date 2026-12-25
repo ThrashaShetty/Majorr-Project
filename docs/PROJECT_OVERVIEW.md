@@ -49,8 +49,8 @@ It contains:
 | External cohort definition and preprocessing (TotalSegmentator, 91 subjects) | Done, independently verified |
 | External evaluation | Done: 90 of 90 subjects, independently verified |
 | External statistical analysis | Done under the frozen SAP v1 + Amendment 01 (`results/external_ts/analysis/phaseB_20261124T052029Z/`) |
-| Dashboard view of research results | Pending |
-| Exploratory features (Phase C): uncertainty, click refinement, extended dashboard (all 4 methods), history and export | Implemented as new files; tested with fake models ([EXPLORATORY_FEATURES](EXPLORATORY_FEATURES.md)). Real-SAM studies **[PENDING: v3 exploratory run]** |
+| Dashboard view of research results | Done: `frontend/results.html` |
+| Exploratory features (Phase C): uncertainty, click refinement, extended dashboard (all 4 methods), history and export | Implemented as new files; tested with fake models ([EXPLORATORY_FEATURES](EXPLORATORY_FEATURES.md)); real-SAM exploratory studies done ([RESULTS_MULTI_DATASET](RESULTS_MULTI_DATASET.md)) |
 | MRI cross-modality check | Not done |
 
 ## Results

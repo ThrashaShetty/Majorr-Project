@@ -49,3 +49,11 @@ results/v*/**/overlays/
 Thumbs.db
 .vscode/
 .idea/
+
+# Downloaded datasets (tens of GB; get them with download_data.py, never commit)
+MSD_datasets/
+data/Task0*/
+*.tar
+*.nii.gz
+PH2*/
+*.zip

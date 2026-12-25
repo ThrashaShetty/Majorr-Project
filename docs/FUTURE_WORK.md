@@ -16,7 +16,7 @@ Each item below follows from a measured limitation. None has been carried out, e
 6. **3D and inter-slice consistency.** Propagate prompts across adjacent slices; assess slices that
    contain no spleen.
 7. **Uncertainty.** The exploratory maps (multimask entropy and disagreement, K-perturbation variance)
-   are implemented, but their link to error is untested **[PENDING: v3 exploratory run]**. Next steps:
+   are implemented, and track error in exploratory runs (spleen A5 variance ρ −0.561; liver ρ −0.830), but are not calibrated. Next steps:
    calibration, and a principled method. SAM ViT-B has no dropout, so MC Dropout is unavailable.
    Also, a user study of click refinement with real annotators, instead of the simulated user.
 8. **Application.** A read-only dashboard view of the verified research results, and authentication if

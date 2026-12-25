@@ -1,0 +1,445 @@
+{
+ "stamp": "20261225T071730Z",
+ "support": "case_008_slice_020",
+ "query": "case_002_slice_080",
+ "health": {
+  "sam_loaded": true,
+  "device": "cuda:0",
+  "detail": null,
+  "methods": [
+   "baseline",
+   "enhanced",
+   "a5",
+   "single"
+  ],
+  "features": [
+   "prompt_overlay",
+   "uncertainty_multimask",
+   "uncertainty_perturbation",
+   "click_refinement"
+  ],
+  "note": "Exploratory features; not part of the frozen confirmatory analysis. Research prototype, not for diagnosis."
+ },
+ "runs": {
+  "baseline": {
+   "success": true,
+   "note": "Exploratory features; not part of the frozen confirmatory analysis. Research prototype, not for diagnosis.",
+   "session_id": "143aa8c418694c91bccd5a1869785641",
+   "run_id": 1,
+   "method": "baseline",
+   "method_used": "baseline",
+   "a5_ratio": null,
+   "sam_score": 0.9674406051635742,
+   "prompts": {
+    "box": [
+     89.0,
+     248.0,
+     195.0,
+     361.0
+    ],
+    "points": [],
+    "labels": []
+   },
+   "metrics": {
+    "dice": 0.912762937153181,
+    "iou": 0.8395252225519287,
+    "precision": 0.9403084286094124,
+    "recall": 0.8867853560682046,
+    "boundary_iou": 0.6851708674810577
+   },
+   "has_ground_truth": true,
+   "uncertainty": {
+    "entropy_score": 0.5065560940009471,
+    "disagreement_score": 0.2152615144418424,
+    "variance_score": 0.07898697214734951,
+    "k": 8
+   }
+  },
+  "enhanced": {
+   "success": true,
+   "note": "Exploratory features; not part of the frozen confirmatory analysis. Research prototype, not for diagnosis.",
+   "session_id": "ff608add78cd47e1b475a75919d3b447",
+   "run_id": 2,
+   "method": "enhanced",
+   "method_used": "enhanced",
+   "a5_ratio": null,
+   "sam_score": 0.831198513507843,
+   "prompts": {
+    "box": [
+     89.0,
+     248.0,
+     195.0,
+     361.0
+    ],
+    "points": [
+     [
+      283.0,
+      124.0
+     ],
+     [
+      216.0,
+      165.0
+     ],
+     [
+      213.0,
+      132.0
+     ],
+     [
+      194.0,
+      186.0
+     ],
+     [
+      83.0,
+      137.0
+     ],
+     [
+      193.0,
+      170.0
+     ],
+     [
+      105.0,
+      207.0
+     ],
+     [
+      97.0,
+      195.0
+     ],
+     [
+      94.0,
+      203.0
+     ],
+     [
+      295.0,
+      131.0
+     ],
+     [
+      248.0,
+      418.0
+     ],
+     [
+      278.0,
+      135.0
+     ],
+     [
+      205.0,
+      162.0
+     ],
+     [
+      260.0,
+      129.0
+     ],
+     [
+      253.0,
+      136.0
+     ],
+     [
+      100.0,
+      308.0
+     ]
+    ],
+    "labels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "metrics": {
+    "dice": 0.7963163039563719,
+    "iou": 0.6615660796717387,
+    "precision": 0.6752464880900445,
+    "recall": 0.9702858575727181,
+    "boundary_iou": 0.4950083194675541
+   },
+   "has_ground_truth": true,
+   "uncertainty": {
+    "entropy_score": 0.7767817657318801,
+    "disagreement_score": 0.3870053858846238,
+    "variance_score": 0.19509691365686152,
+    "k": 8
+   }
+  },
+  "a5": {
+   "success": true,
+   "note": "Exploratory features; not part of the frozen confirmatory analysis. Research prototype, not for diagnosis.",
+   "session_id": "5e233c07cf8944f393bef0771fcc3215",
+   "run_id": 3,
+   "method": "a5",
+   "method_used": "baseline",
+   "a5_ratio": 0.9410734392593519,
+   "sam_score": 0.9674406051635742,
+   "prompts": {
+    "box": [
+     89.0,
+     248.0,
+     195.0,
+     361.0
+    ],
+    "points": [],
+    "labels": []
+   },
+   "metrics": {
+    "dice": 0.912762937153181,
+    "iou": 0.8395252225519287,
+    "precision": 0.9403084286094124,
+    "recall": 0.8867853560682046,
+    "boundary_iou": 0.6851708674810577
+   },
+   "has_ground_truth": true,
+   "uncertainty": {
+    "entropy_score": 0.5065560940009471,
+    "disagreement_score": 0.2152615144418424,
+    "variance_score": 0.07898697214734951,
+    "k": 8
+   }
+  },
+  "single": {
+   "success": true,
+   "note": "Exploratory features; not part of the frozen confirmatory analysis. Research prototype, not for diagnosis.",
+   "session_id": "36e12ff6a6984a45af350fbf885e1307",
+   "run_id": 4,
+   "method": "single",
+   "method_used": "single",
+   "a5_ratio": null,
+   "sam_score": 0.7892493009567261,
+   "prompts": {
+    "box": [
+     89.0,
+     248.0,
+     195.0,
+     361.0
+    ],
+    "points": [
+     [
+      283.0,
+      124.0
+     ],
+     [
+      216.0,
+      165.0
+     ],
+     [
+      213.0,
+      132.0
+     ],
+     [
+      194.0,
+      186.0
+     ],
+     [
+      83.0,
+      137.0
+     ],
+     [
+      193.0,
+      170.0
+     ],
+     [
+      105.0,
+      207.0
+     ],
+     [
+      97.0,
+      195.0
+     ],
+     [
+      94.0,
+      203.0
+     ],
+     [
+      295.0,
+      131.0
+     ],
+     [
+      248.0,
+      418.0
+     ],
+     [
+      278.0,
+      135.0
+     ],
+     [
+      205.0,
+      162.0
+     ],
+     [
+      260.0,
+      129.0
+     ],
+     [
+      253.0,
+      136.0
+     ],
+     [
+      100.0,
+      308.0
+     ]
+    ],
+    "labels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "metrics": {
+    "dice": 0.43563673961743926,
+    "iou": 0.2784754351178674,
+    "precision": 0.6964187327823691,
+    "recall": 0.316950852557673,
+    "boundary_iou": 0.1323511356660528
+   },
+   "has_ground_truth": true,
+   "uncertainty": {
+    "entropy_score": 0.7767817657318801,
+    "disagreement_score": 0.3870053858846238,
+    "variance_score": 0.19509691365686152,
+    "k": 8
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "health: SAM loaded with real checkpoint",
+   "ok": true,
+   "detail": {
+    "device": "cuda:0",
+    "detail": null,
+    "load_s": 8.1
+   }
+  },
+  {
+   "check": "segment[baseline]: 200, prompts+mask+overlay+uncertainty maps decode",
+   "ok": true,
+   "detail": {
+    "seconds": 1.1,
+    "method_used": "baseline",
+    "dice": 0.912762937153181,
+    "n_points": 0,
+    "entropy": 0.5065560940009471
+   }
+  },
+  {
+   "check": "segment[enhanced]: 200, prompts+mask+overlay+uncertainty maps decode",
+   "ok": true,
+   "detail": {
+    "seconds": 1.36,
+    "method_used": "enhanced",
+    "dice": 0.7963163039563719,
+    "n_points": 16,
+    "entropy": 0.7767817657318801
+   }
+  },
+  {
+   "check": "segment[a5]: 200, prompts+mask+overlay+uncertainty maps decode",
+   "ok": true,
+   "detail": {
+    "seconds": 0.69,
+    "method_used": "baseline",
+    "dice": 0.912762937153181,
+    "n_points": 0,
+    "entropy": 0.5065560940009471
+   }
+  },
+  {
+   "check": "segment[single]: 200, prompts+mask+overlay+uncertainty maps decode",
+   "ok": true,
+   "detail": {
+    "seconds": 0.74,
+    "method_used": "single",
+    "dice": 0.43563673961743926,
+    "n_points": 16,
+    "entropy": 0.7767817657318801
+   }
+  },
+  {
+   "check": "refine: positive + negative clicks accepted, mask updated",
+   "ok": true,
+   "detail": {
+    "dice_before": 0.912762937153181,
+    "steps": [
+     {
+      "label": 1,
+      "x": 210,
+      "y": 316,
+      "status": 200,
+      "dice": 0.9628688921141751
+     },
+     {
+      "label": 0,
+      "x": 177,
+      "y": 290,
+      "status": 200,
+      "dice": 0.9633659775117882
+     }
+    ]
+   }
+  },
+  {
+   "check": "reset: returns to the original mask",
+   "ok": true,
+   "detail": {
+    "dice": 0.912762937153181
+   }
+  },
+  {
+   "check": "history: one row per segment call",
+   "ok": true,
+   "detail": {
+    "rows": 4
+   }
+  },
+  {
+   "check": "history/compare: 200",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "export csv: 200 and non-empty",
+   "ok": true,
+   "detail": {
+    "bytes": 2604
+   }
+  },
+  {
+   "check": "export html: 200 and non-empty",
+   "ok": true,
+   "detail": {
+    "bytes": 1547310
+   }
+  },
+  {
+   "check": "export pdf: 200 and non-empty",
+   "ok": true,
+   "detail": {
+    "bytes": 275110
+   }
+  }
+ ],
+ "passed": 12,
+ "total": 12
+}

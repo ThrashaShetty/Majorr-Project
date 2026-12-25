@@ -1,0 +1,158 @@
+{
+ "note": "Exploratory dashboard runs. NOT part of the frozen confirmatory analysis; single interactive runs, not cohort results. Research prototype, not for diagnosis.",
+ "reference_id": 4,
+ "runs": [
+  {
+   "id": 4,
+   "method": "single",
+   "method_used": "single",
+   "query_image_name": "case_002_slice_080.png",
+   "values": {
+    "dice": 0.43563673961743926,
+    "iou": 0.2784754351178674,
+    "precision": 0.6964187327823691,
+    "recall": 0.316950852557673,
+    "boundary_iou": 0.1323511356660528,
+    "entropy_score": 0.7767817657318801,
+    "disagreement_score": 0.3870053858846238,
+    "variance_score": 0.19509691365686152,
+    "sam_score": 0.7892493009567261
+   },
+   "refined": {
+    "dice": null,
+    "iou": null,
+    "precision": null,
+    "recall": null,
+    "boundary_iou": null
+   },
+   "n_clicks": 0,
+   "delta_vs_reference": {
+    "dice": 0.0,
+    "iou": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "boundary_iou": 0.0,
+    "entropy_score": 0.0,
+    "disagreement_score": 0.0,
+    "variance_score": 0.0,
+    "sam_score": 0.0
+   }
+  },
+  {
+   "id": 3,
+   "method": "a5",
+   "method_used": "baseline",
+   "query_image_name": "case_002_slice_080.png",
+   "values": {
+    "dice": 0.912762937153181,
+    "iou": 0.8395252225519287,
+    "precision": 0.9403084286094124,
+    "recall": 0.8867853560682046,
+    "boundary_iou": 0.6851708674810577,
+    "entropy_score": 0.5065560940009471,
+    "disagreement_score": 0.2152615144418424,
+    "variance_score": 0.07898697214734951,
+    "sam_score": 0.9674406051635742
+   },
+   "refined": {
+    "dice": null,
+    "iou": null,
+    "precision": null,
+    "recall": null,
+    "boundary_iou": null
+   },
+   "n_clicks": 0,
+   "delta_vs_reference": {
+    "dice": 0.47712619753574176,
+    "iou": 0.5610497874340614,
+    "precision": 0.24388969582704334,
+    "recall": 0.5698345035105317,
+    "boundary_iou": 0.5528197318150049,
+    "entropy_score": -0.2702256717309329,
+    "disagreement_score": -0.1717438714427814,
+    "variance_score": -0.11610994150951201,
+    "sam_score": 0.17819130420684814
+   }
+  },
+  {
+   "id": 2,
+   "method": "enhanced",
+   "method_used": "enhanced",
+   "query_image_name": "case_002_slice_080.png",
+   "values": {
+    "dice": 0.7963163039563719,
+    "iou": 0.6615660796717387,
+    "precision": 0.6752464880900445,
+    "recall": 0.9702858575727181,
+    "boundary_iou": 0.4950083194675541,
+    "entropy_score": 0.7767817657318801,
+    "disagreement_score": 0.3870053858846238,
+    "variance_score": 0.19509691365686152,
+    "sam_score": 0.831198513507843
+   },
+   "refined": {
+    "dice": null,
+    "iou": null,
+    "precision": null,
+    "recall": null,
+    "boundary_iou": null
+   },
+   "n_clicks": 0,
+   "delta_vs_reference": {
+    "dice": 0.3606795643389326,
+    "iou": 0.3830906445538714,
+    "precision": -0.021172244692324593,
+    "recall": 0.653335005015045,
+    "boundary_iou": 0.36265718380150125,
+    "entropy_score": 0.0,
+    "disagreement_score": 0.0,
+    "variance_score": 0.0,
+    "sam_score": 0.04194921255111694
+   }
+  },
+  {
+   "id": 1,
+   "method": "baseline",
+   "method_used": "baseline",
+   "query_image_name": "case_002_slice_080.png",
+   "values": {
+    "dice": 0.912762937153181,
+    "iou": 0.8395252225519287,
+    "precision": 0.9403084286094124,
+    "recall": 0.8867853560682046,
+    "boundary_iou": 0.6851708674810577,
+    "entropy_score": 0.5065560940009471,
+    "disagreement_score": 0.2152615144418424,
+    "variance_score": 0.07898697214734951,
+    "sam_score": 0.9674406051635742
+   },
+   "refined": {
+    "dice": null,
+    "iou": null,
+    "precision": null,
+    "recall": null,
+    "boundary_iou": null
+   },
+   "n_clicks": 0,
+   "delta_vs_reference": {
+    "dice": 0.47712619753574176,
+    "iou": 0.5610497874340614,
+    "precision": 0.24388969582704334,
+    "recall": 0.5698345035105317,
+    "boundary_iou": 0.5528197318150049,
+    "entropy_score": -0.2702256717309329,
+    "disagreement_score": -0.1717438714427814,
+    "variance_score": -0.11610994150951201,
+    "sam_score": 0.17819130420684814
+   }
+  }
+ ],
+ "best": {
+  "dice": 3,
+  "iou": 3,
+  "precision": 3,
+  "recall": 2,
+  "boundary_iou": 3
+ },
+ "same_query": true
+}

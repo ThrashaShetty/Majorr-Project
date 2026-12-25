@@ -1,0 +1,20 @@
+LIVER - all methods (685 queries, 26 volumes; mean of per-volume means ± std over volumes)
+====================================================================================================
+Method                          Dice     IoU    Prec     Rec    BIoU   Time ms  Δ Dice vs Base   Holm p
+Baseline                0.646±0.103   0.541   0.587   0.857   0.348       508               —         
+Enhanced v2 (FoB)       0.477±0.105   0.366   0.400   0.735   0.217      1020          -0.169 8.94e-08
+A5 (adaptive)           0.646±0.104   0.540   0.586   0.859   0.347       551          -0.000    0.496
+Single-mask             0.376±0.137   0.291   0.360   0.507   0.193      1029          -0.270 8.94e-08
+
+A5 kept the Baseline box on 95% of queries.
+Mean Dice after 0..5 simulated clicks: Baseline 0.659 → 0.727 → 0.794 → 0.850 → 0.895 → 0.914 | A5 0.659 → 0.721 → 0.792 → 0.849 → 0.894 → 0.914
+Uncertainty vs Dice (Spearman rho, slice level / unit level):
+  baseline_entropy_score         -0.419 (p=1.5e-30, n=685) / -0.830 (p=1.5e-07, n=26)
+  baseline_disagreement_score    -0.448 (p=3.4e-35, n=685) / -0.783 (p=2.3e-06, n=26)
+  baseline_variance_score        -0.353 (p=1.6e-21, n=685) / -0.521 (p=0.0063, n=26)
+  a5_entropy_score               -0.430 (p=3.1e-32, n=685) / -0.833 (p=1.3e-07, n=26)
+  a5_disagreement_score          -0.443 (p=3.3e-34, n=685) / -0.777 (p=3e-06, n=26)
+  a5_variance_score              -0.405 (p=2e-28, n=685) / -0.448 (p=0.022, n=26)
+
+Reproduction check: Baseline Dice 0.6462 vs earlier run 0.6462 -> MATCH
+Frozen-Baseline mask mismatches: 0 | failed queries: 0 | runtime 741.1 s

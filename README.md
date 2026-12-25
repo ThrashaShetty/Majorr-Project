@@ -362,6 +362,28 @@ Mean ± std over successful rows. v1 = original prompts (`results/`); v2 = with 
 * FoB v2 failed on 1 slice (`case_052_slice_085`) because no background candidate lies inside the
   body. The failure is recorded in the CSV.
 
+## 21b. Multi-dataset results, uncertainty, clicks and results page (exploratory, 2026-12-25)
+
+All four methods on five datasets with real SAM ViT-B (GPU), one fixed protocol, mean of per-patient Dice:
+
+| Dataset | n | Baseline | Enhanced v2 | A5 | Single-mask |
+|---|---|---|---|---|---|
+| Skin lesions (PH2) | 200 images | 0.829 | 0.762 ↓ | 0.828 = | 0.711 ↓ |
+| Liver (MSD Task03) | 26 patients | 0.646 | 0.477 ↓ | 0.646 = | 0.376 ↓ |
+| Spleen (MSD Task09) | 8 patients | 0.419 | 0.332 = | 0.463 = | 0.307 = |
+| Pancreas (MSD Task07) | 56 patients | 0.298 | 0.188 ↓ | 0.292 = | 0.170 ↓ |
+| Lung tumour (MSD Task06) | 13 patients | 0.011 | 0.042 ↑ | 0.013 = | 0.070 ↑ |
+
+↓/↑ significantly worse or better than Baseline (Wilcoxon, Holm, α = 0.05); = not significant.
+
+* **Results page:** open `frontend/results.html` directly in a browser (no server needed). Rebuild its data
+  with `python tools/build_results_page.py` after new runs in `results/exploratory/`.
+* **Details and conclusion against the 10 objectives:** [docs/RESULTS_MULTI_DATASET.md](docs/RESULTS_MULTI_DATASET.md).
+* **Data:** `python download_data.py --data_dir <dir>` downloads MSD spleen, liver (~29 GB), pancreas and lung.
+  PH2 comes from Kaggle. Datasets are not in this repository (see `.gitignore`).
+* **Re-run:** `python evaluate_methods.py --organ <spleen|liver|pancreas|lung_tumour|skin> --data_dir <dir>` (uses
+  `evaluate_organ.py` and `evaluate_skin.py`); `python experiments/exploratory/dashboard_e2e_check.py`.
+
 ## 22. Known limitations
 
 * **Support box transfer:** a support bounding box is not anatomically correct for a different
